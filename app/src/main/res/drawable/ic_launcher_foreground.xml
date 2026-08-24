@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 音符：圆点 + 旗杆 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M42,78c-6.6,0 -12,-4 -12,-9s5.4,-9 12,-9c1.2,0 2.4,0.2 3.4,0.5V38l28,-6.5v23c-1,-0.3 -2.2,-0.5 -3.4,-0.5c-6.6,0 -12,4 -12,9s5.4,9 12,9c1.2,0 2.4,-0.2 3.4,-0.5V37.5l-19.4,4.5V69c0,5 -5.4,9 -12,9z" />
+</vector>

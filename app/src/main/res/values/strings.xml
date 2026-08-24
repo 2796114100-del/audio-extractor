@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">音频提取</string>
+    <string name="tab_tracks">曲目</string>
+    <string name="tab_collections">收藏夹</string>
+    <string name="extract_from_video">从视频提取</string>
+    <string name="import_audio">导入音频文件</string>
+    <string name="select_video">选择视频</string>
+    <string name="select_audio">选择音频</string>
+    <string name="extract">提取</string>
+    <string name="extracting">正在提取…</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="rename">重命名</string>
+    <string name="save_to_device">保存到设备</string>
+    <string name="add_to_collection">加入收藏夹</string>
+    <string name="new_collection">新建收藏夹</string>
+    <string name="collection_name">收藏夹名称</string>
+    <string name="confirm">确定</string>
+    <string name="sleep_timer">定时关闭</string>
+    <string name="sleep_off">关闭</string>
+    <string name="sleep_15">15 分钟</string>
+    <string name="sleep_30">30 分钟</string>
+    <string name="sleep_45">45 分钟</string>
+    <string name="sleep_60">60 分钟</string>
+    <string name="sleep_custom">自定义</string>
+    <string name="empty_library">曲库空空如也</string>
+    <string name="empty_library_hint">点右下角按钮，提取视频里的音频或直接导入音频文件</string>
+    <string name="empty_collections">还没有收藏夹</string>
+    <string name="empty_collections_hint">新建收藏夹，把喜欢的曲目分类收好</string>
+    <string name="empty_collection_tracks">这个收藏夹还没有曲目，长按曲目可加入</string>
+    <string name="delete_confirm_title">确认删除？</string>
+    <string name="delete_confirm_message">删除后无法恢复</string>
+    <string name="extract_success">提取完成</string>
+    <string name="go_listen">去听听</string>
+    <string name="import_success">导入成功</string>
+    <string name="share">分享</string>
+    <string name="sleep_timer_active">定时关闭 %s</string>
+</resources>
